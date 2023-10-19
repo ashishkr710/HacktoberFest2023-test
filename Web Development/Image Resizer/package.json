@@ -5,13 +5,12 @@
   "description": "App to resize image dimensions",
   "main": "main.js",
   "scripts": {
-    "start": "electron ."
+    "start": "node init && electron ."
   },
   "author": "Debosmita Chatterjee",
   "license": "ISC",
   "dependencies": {
     "electron": "^22.0.0",
-   
     "resize-img": "^1.1.2",
     "toastify-js": "^1.12.0"
   },

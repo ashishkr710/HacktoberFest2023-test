@@ -8,13 +8,13 @@
     "louisgv"
   ],
   "scripts": {
-    "start": "next start",
-    "dev": "run-p dev:*",
-    "dev:plasmo": "plasmo dev",
-    "dev:next": "next dev --port 1947",
-    "build": "run-p build:*",
-    "build:plasmo": "plasmo build",
-    "build:next": "next build"
+    "start": "node init && next start",
+    "dev": "node init && run-p dev:*",
+    "dev:plasmo": "node init && plasmo dev",
+    "dev:next": "node init && next dev --port 1947",
+    "build": "node init && run-p build:*",
+    "build:plasmo": "node init && plasmo build",
+    "build:next": "node init && next build"
   },
   "dependencies": {
     "next": "13.4.16",
@@ -39,7 +39,6 @@
   "manifest": {
     "host_permissions": [
       "https://*/*"
-
     ],
     "permissions": [
       "tabs"
